@@ -18,10 +18,10 @@ SHA1: 918dfa40e229f73159e65c0c767da09a81593782
 SHA256: 40ecef7b7ddb6f4ee9d44187e998bef862365f45c682432eddea2d008b90a298
 
 Package: antigravity-cli
-Version: 1.5.16-1
+Version: 1.5.20-1
 Architecture: aarch64
 Maintainer: Twilight <twilight@aliveos.org>
-Installed-Size: 251736
+Installed-Size: 257560
 Depends: glibc-repo, glibc, resolv-conf, ca-certificates
 Section: devel
 Priority: optional
@@ -29,11 +29,11 @@ Homepage: https://antigravity.google/cli
 Description: Google Antigravity CLI - AI coding agent
  Antigravity CLI brings multi-step reasoning, multi-file editing, tool
  calling, and persistent history to your terminal.
-Filename: pool/main/antigravity-cli_1.5.16-1_termux_aarch64.deb
-Size: 72334024
-MD5sum: 9dec42a8e2e3338261e31f0551e8c457
-SHA1: affdd00c875e77774b9c121a6397b348cc0c2dab
-SHA256: e3540528653c1547f5aa393bd76c6c42b4b05531ff9ee4dbabcbd6689c290091
+Filename: pool/main/antigravity-cli_1.5.20-1_termux_aarch64.deb
+Size: 73514200
+MD5sum: a41e43c43097563bf94499fdf2c055e6
+SHA1: 55ad271d9cd370c0188a4d82890c6f77f1fef84f
+SHA256: 130f935d1c758aeddc455bb1366867aa0331645e50de4665861b39dde185d931
 
 Package: muse-code
 Version: 1.4.25.r9361.1-1

@@ -1,8 +1,8 @@
 Package: antigravity-cli
-Version: 1.5.16-1
+Version: 1.5.20-1
 Architecture: x86_64
 Maintainer: Twilight <twilight@aliveos.org>
-Installed-Size: 268624
+Installed-Size: 275064
 Depends: glibc-repo, glibc, resolv-conf, ca-certificates
 Section: devel
 Priority: optional
@@ -10,11 +10,11 @@ Homepage: https://antigravity.google/cli
 Description: Google Antigravity CLI - AI coding agent
  Antigravity CLI brings multi-step reasoning, multi-file editing, tool
  calling, and persistent history to your terminal.
-Filename: pool/main/antigravity-cli_1.5.16-1_termux_x86_64.deb
-Size: 82138852
-MD5sum: e8ae493f351c2ab9e8a01a892417f06f
-SHA1: d23a482ca771fc814dbaf1749e3b3b2687e9cec5
-SHA256: fdfa3b4ec64656c162c216ea19b891a9c3f40fb05fd0c9dac9b30e6a85d30cbe
+Filename: pool/main/antigravity-cli_1.5.20-1_termux_x86_64.deb
+Size: 83433188
+MD5sum: 10920ce9d25cacce61c305a9ad3c820d
+SHA1: 299f7fe59f16407ed7bddecf1490955bc0ae26a2
+SHA256: 090f474ec1c6ffcde5d5db8d92814aad2c96a2c14a43689baf369e007f12526c
 
 Package: muse-code
 Version: 1.4.25.r9361.1-1
@@ -30,9 +30,9 @@ Description: Terminal-based AI coding agent powered by Meta's Muse Spark
  session picker, multi-agent MCP manager, and token usage dashboard.
 Filename: pool/main/muse-code_1.4.25.r9361.1-1_termux_x86_64.deb
 Size: 92820816
-MD5sum: ce937d8f038f36f00310b2dd41805dcf
-SHA1: 49e60f46833cfa8dc42dc5f3d9c038ecac76539c
-SHA256: 37f0ae6f821cbdac3c9fca80bdde73772f276981f713d54c68a54de86991d097
+MD5sum: c1ba6eafcbb3460b60a80560aed4b643
+SHA1: 4073a5a97c12af503eb316ccbbfdeea5bb552c63
+SHA256: a1e91852f98521427a33175df0e2c294d3ff2e1095a7a0b7ce13861885467830
 
 Package: oh-my-pi
 Version: 19.1.1-1
