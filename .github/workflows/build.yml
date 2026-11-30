@@ -34,7 +34,16 @@ jobs:
       - name: Install dependencies
         run: |
           sudo apt-get update
-          sudo apt-get install -y dpkg-dev gcc-aarch64-linux-gnu upx-ucl cmake ninja-build ccache git perl python3 pkg-config
+          sudo apt-get install -y dpkg-dev gcc-aarch64-linux-gnu upx-ucl ninja-build ccache git perl python3 pkg-config
+
+      - name: Install a newer CMake
+        # agentty 0.9.66 vendors jaal, which requires CMake >= 3.29
+        # (cmake_minimum_required), and maya needs CMake >= 3.31 to
+        # advertise C++26. Ubuntu ships 3.28.
+        run: |
+          python3 -m pip install --user --upgrade "cmake==3.31.6"
+          echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+          "$HOME/.local/bin/cmake" --version
 
       - name: Create output directory
         run: mkdir -p debs
