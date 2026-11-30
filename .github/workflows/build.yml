@@ -86,8 +86,16 @@ jobs:
           # different comments, so the patches no longer apply on new tags.
           # Apply only when the Android guard is missing, to stay green on
           # both old and new upstreams.
-          if grep -q 'STREQUAL "Android"' agentty-src/third_party/maya/third_party/jaal/CMakeLists.txt; then
+          #
+          # jaal: the old build gated the epoll backend on
+          # CMAKE_SYSTEM_NAME STREQUAL "Linux". Newer tags replaced that
+          # with compile-time detection (jaal_target_is), where __linux__
+          # is defined on Android too, so epoll is picked there as well.
+          JAAL_CMAKE=agentty-src/third_party/maya/third_party/jaal/CMakeLists.txt
+          if grep -q 'STREQUAL "Android"' "$JAAL_CMAKE"; then
             echo "jaal already handles Android, skipping android-epoll.patch"
+          elif ! grep -q 'STREQUAL "Linux"' "$JAAL_CMAKE"; then
+            echo "jaal no longer gates on CMAKE_SYSTEM_NAME (compile-time detection), skipping android-epoll.patch"
           else
             git -C agentty-src/third_party/maya/third_party/jaal apply "$GITHUB_WORKSPACE/packages/agentty/android-epoll.patch"
           fi
