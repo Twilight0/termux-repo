@@ -29,13 +29,13 @@ Description: Terminal-based AI coding agent powered by Meta's Muse Spark
  With opt-in AVX2 legacy fallback (MUSE_QEMU=1), interactive curses TUI
  session picker, multi-agent MCP manager, and token usage dashboard.
 Filename: pool/main/muse-code_1.4.25.r9361.1-1_termux_x86_64.deb
-Size: 92820816
-MD5sum: c1ba6eafcbb3460b60a80560aed4b643
-SHA1: 4073a5a97c12af503eb316ccbbfdeea5bb552c63
-SHA256: a1e91852f98521427a33175df0e2c294d3ff2e1095a7a0b7ce13861885467830
+Size: 92820820
+MD5sum: 215dabf7ad58402f76abce4c79d5f260
+SHA1: d2c7b525ba71dda8043a0337f173b0c5a3da4b52
+SHA256: ad6be5fd4a2eaaa8ec65b871edc3c78135e670183a35029d687f89b81877510f
 
 Package: oh-my-pi
-Version: 19.1.1-1
+Version: 19.3.0-1
 Architecture: x86_64
 Maintainer: Twilight <twilight@aliveos.org>
 Installed-Size: 2
@@ -47,11 +47,11 @@ Description: Oh-My-Pi - a coding agent with the IDE wired in
  Plugin manager for Pi - think oh-my-zsh but for Pi. Install themes,
  agents, commands, and tools with a single command. Uses glibc bridge
  for Termux compatibility. Binary downloaded on first run.
-Filename: pool/main/oh-my-pi_19.1.1-1_termux_x86_64.deb
+Filename: pool/main/oh-my-pi_19.3.0-1_termux_x86_64.deb
 Size: 2132
-MD5sum: 78bcd9f5f506a3c6a8f150f139d6bfdb
-SHA1: 14123ca18ae81d5b860159a0d0652b7bd13ecee9
-SHA256: d85bff6b9ccb152c002f6203f56a18064eb2cd68da31feffa13e26b0d827ece5
+MD5sum: 51af1408da2b3e86c22e02ae5a004b95
+SHA1: 652d563161b3fb2aab2586b982d624a65b66e773
+SHA256: 2a3be3c288c1b4c237ef22d9c3fb7d0c5e3c88f5cb17dcf892ef5d80602a0c9f
 
 Package: opencode-legacy
 Version: 1.19.6-1
@@ -72,10 +72,10 @@ SHA1: 4ce467c9b7fae543de60133323b5103a38181bc6
 SHA256: a4d5def6138cd9a84fdc91b42f275622aed645b9287d504831e6024521d42842
 
 Package: opencode
-Version: 2.3.2-1
+Version: 2.4.3-1
 Architecture: x86_64
 Maintainer: Twilight <twilight@aliveos.org>
-Installed-Size: 246942
+Installed-Size: 269254
 Depends: glibc-repo, glibc, ripgrep, jq, nodejs-lts
 Section: devel
 Priority: optional
@@ -84,8 +84,8 @@ Description: AI-powered coding assistant for the terminal (v2)
  OpenCode is an interactive AI coding assistant that runs in your terminal.
  Runs on the glibc bridge with an exec-spawn shim; no proot required.
  Conflicts with  (v1): install only one of them.
-Filename: pool/main/opencode_2.3.2-1_termux_x86_64.deb
-Size: 94210388
-MD5sum: 3d726ece825397995028f0749c64e1b3
-SHA1: 079461638e5bcfbd2620b3290c2dec516e248b2c
-SHA256: a0b433a721201a0e3d89217dda3b155ced9760749c761ddffe26ce8d7d9f1d50
+Filename: pool/main/opencode_2.4.3-1_termux_x86_64.deb
+Size: 99462684
+MD5sum: 84d48a714a532f8888bad455a8369899
+SHA1: 3354fa5a460e76ed16dab6207d8ca91566abb776
+SHA256: a0d8e15eb2ce00444f68ea834b89bde9b25c4ff7f7164340ea22d577c1f516e5
