@@ -52,10 +52,10 @@ Description: Install and run Python applications in isolated environments
  isolated venvs and exposes their binaries on PATH. Drop-in return
  of the package removed from upstream Termux repos.
 Filename: pool/main/pipx_1.19.2-1_all.deb
-Size: 1188
-MD5sum: c9b8939e3915a26f8aeee0116acef01c
-SHA1: 7908760a7a58c380052c931082149b2bb8353eb9
-SHA256: e4447a8e79a003d7b7cb49bf30deaf12b3561707758d29c208c59c24e3910502
+Size: 1184
+MD5sum: da683bda61efbffb7c663c1d7f7527b1
+SHA1: d9d424abedf8c9de0f5782b656ff5f38255d2869
+SHA256: a6e29a3e9bdf78eb36e688a4ccb7be81ff73e2f52af41c09b2da6626e7dc0161
 
 Package: termux-mcp
 Version: 0.15.0-1
@@ -78,7 +78,7 @@ SHA1: a7c4e3e5e40b9800d2e48f0024792da3376b4dee
 SHA256: ceb32a82011fa257c9fbd4145c9d3b59cac9c7fb9c1f1063a005cf1b1447718e
 
 Package: wrangler
-Version: 4.169.1-1
+Version: 4.171.0-1
 Architecture: all
 Maintainer: Twilight <twilight@aliveos.org>
 Installed-Size: 0
@@ -90,14 +90,14 @@ Description: Cloudflare Workers CLI
  Cloudflare Workers command-line tooling. Cloud API commands only
  (deploy, tail, pages, r2, kv, etc). Local dev server (wrangler dev)
  is not supported on Termux as workerd does not ship Android binaries.
-Filename: pool/main/wrangler_4.169.1-1_all.deb
+Filename: pool/main/wrangler_4.171.0-1_all.deb
 Size: 1544
-MD5sum: 23e270e0197330087440dfe96a596f1d
-SHA1: fd33662ed4bf75ecd62ff5837d097ec6811e82f3
-SHA256: c531a79b4ed4f065147f5880665da5d17f83d490a29789d31d925b98cbd7358c
+MD5sum: bbfd0ba19cc704f49cb65e69f8bc03a4
+SHA1: c90707f254a63a24f421c4cc0898920a8c8dbb20
+SHA256: 60bc918d78108fdfaa92c03d5637bec445de18b465e113db63ab68d36de9aa53
 
 Package: yt-dlp-git
-Version: 2026.11.24-1
+Version: 2026.12.04-1
 Architecture: all
 Maintainer: Twilight <twilight@aliveos.org>
 Installed-Size: 0
@@ -109,11 +109,11 @@ Description: Video/audio downloader, git master snapshot
  yt-dlp installed straight from upstream master, so site extractors
  are days (not months) old. Reinstall/upgrade the package to pull the
  latest fixes. Pair with curl-cffi for --impersonate support.
-Filename: pool/main/yt-dlp-git_2026.11.24-1_all.deb
+Filename: pool/main/yt-dlp-git_2026.12.04-1_all.deb
 Size: 1072
-MD5sum: c492a25390d4faee6701c0a1c9ddda4c
-SHA1: a18eef9f9c6b8d1ed661c37d99e084b5cacd83cb
-SHA256: 4d701e6e53eb6a0aebb0d853099e74985631749b44c9c0e15f4ed99f2b4f7c76
+MD5sum: 4dbfc90cc24df9249a2bffe46f5618cd
+SHA1: d4415af3d3307143b2b507865b795ce288378054
+SHA256: 864aca1fe00571ab4623e70e035938fc796bbf8f6c8da56ed523d1456b77075d
 
 Package: yt-tui
 Version: 1.3.0-1
@@ -129,7 +129,7 @@ Description: Curses TUI for yt-dlp with search and queueing
  with yt-dlp: YouTube search (videos + playlists), format picker,
  queue progress, history and mpv-style playback via termux-open.
 Filename: pool/main/yt-tui_1.3.0-1_all.deb
-Size: 1120
-MD5sum: 27b0d9f66ed8ce22d49c2c2ceb1e3e65
-SHA1: 869250437fdcfcac11dddcf7bb5ff0dd03eede99
-SHA256: 2a9fe52291f2cd2ed4e8e6a4578651b668dc4acac9904e6855d240197c6dcec6
+Size: 1116
+MD5sum: 749ca0a59615cf27329477ed4b3f3255
+SHA1: 5acf778663901540a6e077abec146aa3a2efe859
+SHA256: 6ef511d11c05b1b1263297a0c7639922f3a947459926f9c61bcb01500c97e394

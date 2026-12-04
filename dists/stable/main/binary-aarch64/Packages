@@ -1,8 +1,8 @@
 Package: agentty
-Version: 0.9.66-1
+Version: 0.9.72-1
 Architecture: aarch64
 Maintainer: Twilight <twilight@aliveos.org>
-Installed-Size: 18804
+Installed-Size: 19148
 Depends: openssl, libnghttp2, libc++
 Section: devel
 Priority: optional
@@ -11,17 +11,17 @@ Description: Blazing-fast AI pair programming in your terminal
  Native Bionic C++ agent (no proot): one static-ish binary with local
  RAG, any-model providers (including OpenAI-compatible endpoints),
  MCP support and agent skills. Run 'agentty' then /connect.
-Filename: pool/main/agentty_0.9.66-1_termux_aarch64.deb
-Size: 4734916
-MD5sum: 02d4bf5ff61af28dde273bca40e4a583
-SHA1: 4333d4921ac678f2e00e11d6cd5eaaeb8c774ac7
-SHA256: ce6f988ac5efe14c7333dd048f07f8cea9fd4c1c965d22470db7c50ce25850af
+Filename: pool/main/agentty_0.9.72-1_termux_aarch64.deb
+Size: 4831544
+MD5sum: f64b7c5ddd3d52b045144e7ad0cb5004
+SHA1: 32242b1faf2fc7e21154ab7c2eaec6a675e7758c
+SHA256: fbc8cf58d945f8220b428adb18fd60cddf831d865a7c8306879f0fb5b8ff492d
 
 Package: antigravity-cli
-Version: 1.5.20-1
+Version: 1.5.24-1
 Architecture: aarch64
 Maintainer: Twilight <twilight@aliveos.org>
-Installed-Size: 257560
+Installed-Size: 263576
 Depends: glibc-repo, glibc, resolv-conf, ca-certificates
 Section: devel
 Priority: optional
@@ -29,11 +29,11 @@ Homepage: https://antigravity.google/cli
 Description: Google Antigravity CLI - AI coding agent
  Antigravity CLI brings multi-step reasoning, multi-file editing, tool
  calling, and persistent history to your terminal.
-Filename: pool/main/antigravity-cli_1.5.20-1_termux_aarch64.deb
-Size: 73514200
-MD5sum: a41e43c43097563bf94499fdf2c055e6
-SHA1: 55ad271d9cd370c0188a4d82890c6f77f1fef84f
-SHA256: 130f935d1c758aeddc455bb1366867aa0331645e50de4665861b39dde185d931
+Filename: pool/main/antigravity-cli_1.5.24-1_termux_aarch64.deb
+Size: 74913744
+MD5sum: 60ade4525bea575127d4b85a1a3a0582
+SHA1: 9542a75aaf5c72bc25034d2b337249baf92f295d
+SHA256: b529ded51b4f2e239954296de82ca615ff934fc0574d7141969201644d26c0fc
 
 Package: muse-code
 Version: 1.4.25.r9361.1-1
@@ -54,7 +54,7 @@ SHA1: 807a5565c49907b6dd500f5eac9d159f8bd066b0
 SHA256: 39312d3952cb4f1e16b81d5c6d04738fd5c076e255ecc1330a125611734879b3
 
 Package: oh-my-pi
-Version: 19.3.0-1
+Version: 19.4.3-1
 Architecture: aarch64
 Maintainer: Twilight <twilight@aliveos.org>
 Installed-Size: 2
@@ -66,11 +66,11 @@ Description: Oh-My-Pi - a coding agent with the IDE wired in
  Plugin manager for Pi - think oh-my-zsh but for Pi. Install themes,
  agents, commands, and tools with a single command. Uses glibc bridge
  for Termux compatibility. Binary downloaded on first run.
-Filename: pool/main/oh-my-pi_19.3.0-1_termux_aarch64.deb
+Filename: pool/main/oh-my-pi_19.4.3-1_termux_aarch64.deb
 Size: 2132
-MD5sum: 0f5facab4e9c617ee4de868dac694f9d
-SHA1: 23291d8d1bec2b805064069c70bc19e73b6f8826
-SHA256: 37bcab24dd7dc233cd4ebd0f8ba3b2bd9b09195071c82b7661f9029e488241a5
+MD5sum: a1e0708b52d5a4997de33b9b075e70fd
+SHA1: c7dd71c4a408fbf716cc4ddc6556ca1e0fdeb3e3
+SHA256: a1d23a6198c9feeaf25a77adc0c2b4705865ec10eb00724b7c7c916cd14f1f08
 
 Package: opencode-legacy
 Version: 1.19.6-1
@@ -91,10 +91,10 @@ SHA1: 5898a66a535d0a6f8c52fef56a1cd01dc32f63d2
 SHA256: bcf397d89ddb1cddb5a9ad6a044016af87137d0c6d1faf3e9c37316a9478f388
 
 Package: opencode
-Version: 2.4.3-1
+Version: 2.4.4-1
 Architecture: aarch64
 Maintainer: Twilight <twilight@aliveos.org>
-Installed-Size: 263804
+Installed-Size: 255036
 Depends: glibc-repo, glibc, ripgrep, jq, nodejs-lts
 Section: devel
 Priority: optional
@@ -103,8 +103,8 @@ Description: AI-powered coding assistant for the terminal (v2)
  OpenCode is an interactive AI coding assistant that runs in your terminal.
  Runs on the glibc bridge with an exec-spawn shim; no proot required.
  Conflicts with  (v1): install only one of them.
-Filename: pool/main/opencode_2.4.3-1_termux_aarch64.deb
-Size: 94542348
-MD5sum: bbccbe0d14d026f16a9fd31818cd432d
-SHA1: 28d3fbed5d6102364559e74420c924f61a0eb485
-SHA256: 350b409f482090b254244b74b576bd217cd007c737ec4c96e3c0298bc99e3032
+Filename: pool/main/opencode_2.4.4-1_termux_aarch64.deb
+Size: 94887884
+MD5sum: d851f73cc6f3afa04bc1462e7c33edd4
+SHA1: 6b7bb06e08c5164875f58775e647d5ed7ae5686f
+SHA256: 932ae67bcaee71028b97a1b29b1ef5d25eb63da5b26962e5555d87a69e652ff0

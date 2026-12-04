@@ -1,8 +1,8 @@
 Package: antigravity-cli
-Version: 1.5.20-1
+Version: 1.5.24-1
 Architecture: x86_64
 Maintainer: Twilight <twilight@aliveos.org>
-Installed-Size: 275064
+Installed-Size: 281388
 Depends: glibc-repo, glibc, resolv-conf, ca-certificates
 Section: devel
 Priority: optional
@@ -10,11 +10,11 @@ Homepage: https://antigravity.google/cli
 Description: Google Antigravity CLI - AI coding agent
  Antigravity CLI brings multi-step reasoning, multi-file editing, tool
  calling, and persistent history to your terminal.
-Filename: pool/main/antigravity-cli_1.5.20-1_termux_x86_64.deb
-Size: 83433188
-MD5sum: 10920ce9d25cacce61c305a9ad3c820d
-SHA1: 299f7fe59f16407ed7bddecf1490955bc0ae26a2
-SHA256: 090f474ec1c6ffcde5d5db8d92814aad2c96a2c14a43689baf369e007f12526c
+Filename: pool/main/antigravity-cli_1.5.24-1_termux_x86_64.deb
+Size: 84900160
+MD5sum: c6e4d9d1796aa5e07d89ddb5d368edb2
+SHA1: adaf1ad687166728df646d46c6bd46ef81cce9fc
+SHA256: 7ae9f9e62ee4018cd50767d8b879d5ee5881dcad2a1ac167941722d5a38cb6c3
 
 Package: muse-code
 Version: 1.4.25.r9361.1-1
@@ -30,12 +30,12 @@ Description: Terminal-based AI coding agent powered by Meta's Muse Spark
  session picker, multi-agent MCP manager, and token usage dashboard.
 Filename: pool/main/muse-code_1.4.25.r9361.1-1_termux_x86_64.deb
 Size: 92820820
-MD5sum: 215dabf7ad58402f76abce4c79d5f260
-SHA1: d2c7b525ba71dda8043a0337f173b0c5a3da4b52
-SHA256: ad6be5fd4a2eaaa8ec65b871edc3c78135e670183a35029d687f89b81877510f
+MD5sum: 5f828a0122f3002458b24bae0b639787
+SHA1: 34e0682208ccedadd49ead5017070177788a666a
+SHA256: ba6c061c9fb97809417a42845723a5bdbed45e46242a6a7c9b5d9051189bcc90
 
 Package: oh-my-pi
-Version: 19.3.0-1
+Version: 19.4.3-1
 Architecture: x86_64
 Maintainer: Twilight <twilight@aliveos.org>
 Installed-Size: 2
@@ -47,11 +47,11 @@ Description: Oh-My-Pi - a coding agent with the IDE wired in
  Plugin manager for Pi - think oh-my-zsh but for Pi. Install themes,
  agents, commands, and tools with a single command. Uses glibc bridge
  for Termux compatibility. Binary downloaded on first run.
-Filename: pool/main/oh-my-pi_19.3.0-1_termux_x86_64.deb
+Filename: pool/main/oh-my-pi_19.4.3-1_termux_x86_64.deb
 Size: 2132
-MD5sum: 51af1408da2b3e86c22e02ae5a004b95
-SHA1: 652d563161b3fb2aab2586b982d624a65b66e773
-SHA256: 2a3be3c288c1b4c237ef22d9c3fb7d0c5e3c88f5cb17dcf892ef5d80602a0c9f
+MD5sum: 2121dcd210c5e3d8167e71e5a5db525e
+SHA1: 890e1bce611b65feaab12c2d122049e7819fb7e3
+SHA256: a7317ecb46f3da4edcb549ac72cf7cbfb4358e8318c52404f4b6956daf9e4114
 
 Package: opencode-legacy
 Version: 1.19.6-1
@@ -72,10 +72,10 @@ SHA1: 4ce467c9b7fae543de60133323b5103a38181bc6
 SHA256: a4d5def6138cd9a84fdc91b42f275622aed645b9287d504831e6024521d42842
 
 Package: opencode
-Version: 2.4.3-1
+Version: 2.4.4-1
 Architecture: x86_64
 Maintainer: Twilight <twilight@aliveos.org>
-Installed-Size: 269254
+Installed-Size: 260562
 Depends: glibc-repo, glibc, ripgrep, jq, nodejs-lts
 Section: devel
 Priority: optional
@@ -84,8 +84,8 @@ Description: AI-powered coding assistant for the terminal (v2)
  OpenCode is an interactive AI coding assistant that runs in your terminal.
  Runs on the glibc bridge with an exec-spawn shim; no proot required.
  Conflicts with  (v1): install only one of them.
-Filename: pool/main/opencode_2.4.3-1_termux_x86_64.deb
-Size: 99462684
-MD5sum: 84d48a714a532f8888bad455a8369899
-SHA1: 3354fa5a460e76ed16dab6207d8ca91566abb776
-SHA256: a0d8e15eb2ce00444f68ea834b89bde9b25c4ff7f7164340ea22d577c1f516e5
+Filename: pool/main/opencode_2.4.4-1_termux_x86_64.deb
+Size: 99828556
+MD5sum: 9dbb3f73af6046c745c87f0bc8d8fde6
+SHA1: de8fdaab69dc452deb477005db8ff407335cf13e
+SHA256: 7ac614ca0f9d66d17ae8e9831a6c7499accdd643901f912464cc7823e7604fc4
