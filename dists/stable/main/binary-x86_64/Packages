@@ -1,8 +1,8 @@
 Package: antigravity-cli
-Version: 1.5.24-1
+Version: 1.5.25-1
 Architecture: x86_64
 Maintainer: Twilight <twilight@aliveos.org>
-Installed-Size: 281388
+Installed-Size: 311300
 Depends: glibc-repo, glibc, resolv-conf, ca-certificates
 Section: devel
 Priority: optional
@@ -10,11 +10,11 @@ Homepage: https://antigravity.google/cli
 Description: Google Antigravity CLI - AI coding agent
  Antigravity CLI brings multi-step reasoning, multi-file editing, tool
  calling, and persistent history to your terminal.
-Filename: pool/main/antigravity-cli_1.5.24-1_termux_x86_64.deb
-Size: 84900160
-MD5sum: c6e4d9d1796aa5e07d89ddb5d368edb2
-SHA1: adaf1ad687166728df646d46c6bd46ef81cce9fc
-SHA256: 7ae9f9e62ee4018cd50767d8b879d5ee5881dcad2a1ac167941722d5a38cb6c3
+Filename: pool/main/antigravity-cli_1.5.25-1_termux_x86_64.deb
+Size: 86466744
+MD5sum: eeffa9e5f8525abfbc8f282a47c96c36
+SHA1: dcb883958dc4b08eebd19005a46170de07aa9a83
+SHA256: a06cba73d05bc9ada577a1528714df83e8ad6c7a2c9ac7daf309bc23bfe98fa1
 
 Package: muse-code
 Version: 1.4.25.r9361.1-1
@@ -30,9 +30,9 @@ Description: Terminal-based AI coding agent powered by Meta's Muse Spark
  session picker, multi-agent MCP manager, and token usage dashboard.
 Filename: pool/main/muse-code_1.4.25.r9361.1-1_termux_x86_64.deb
 Size: 92820820
-MD5sum: 5f828a0122f3002458b24bae0b639787
-SHA1: 34e0682208ccedadd49ead5017070177788a666a
-SHA256: ba6c061c9fb97809417a42845723a5bdbed45e46242a6a7c9b5d9051189bcc90
+MD5sum: 57579973760941e0bfee4517d6d240d3
+SHA1: 042b4600702a62060cbc3147d9f5972a9b34c929
+SHA256: d8063459776e3034e34722d1069c3a8f64e3c925829ff059be14b3513308e468
 
 Package: oh-my-pi
 Version: 19.4.3-1
@@ -85,7 +85,7 @@ Description: AI-powered coding assistant for the terminal (v2)
  Runs on the glibc bridge with an exec-spawn shim; no proot required.
  Conflicts with  (v1): install only one of them.
 Filename: pool/main/opencode_2.4.4-1_termux_x86_64.deb
-Size: 99828556
-MD5sum: 9dbb3f73af6046c745c87f0bc8d8fde6
-SHA1: de8fdaab69dc452deb477005db8ff407335cf13e
-SHA256: 7ac614ca0f9d66d17ae8e9831a6c7499accdd643901f912464cc7823e7604fc4
+Size: 99828564
+MD5sum: 2272cd178cfd1da6b5d517e3484a9ad1
+SHA1: 4db07daf1f3ff786b3472efddc540f8753263ddc
+SHA256: ed181630e2caa15b0f6f5a1b99604b670d18f80087fe3f32816e390bddd6d745
