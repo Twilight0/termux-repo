@@ -1,5 +1,5 @@
 Package: 9router
-Version: 0.5.123-1
+Version: 0.5.128-1
 Architecture: all
 Maintainer: Twilight <twilight@aliveos.org>
 Installed-Size: 0
@@ -12,11 +12,11 @@ Description: Free AI coding router with smart fallback
  Cline, Muse Code, etc.) to free and paid providers via an OpenAI-compatible
  endpoint. Features smart auto-fallback, provider health checks, and a
  web dashboard at localhost:20128.
-Filename: pool/main/9router_0.5.123-1_all.deb
-Size: 1164
-MD5sum: ac3cfae867ff5cbbe2b96ca4d00bf1b6
-SHA1: 09f90df83512e2cac60f8b66920f0c738dabf622
-SHA256: b6f0601e7c823c4a1062265ff25ab27904a9bdebc753d2cf47b521ff616d3a5a
+Filename: pool/main/9router_0.5.128-1_all.deb
+Size: 1168
+MD5sum: 887134846847cc65c087498dc23da16f
+SHA1: 30608205d97a71580b4cac1e4bc95fe4bbf0887e
+SHA256: 7c12eb0a906cd17d0ff2e272ce15960f451e8f8736ff25a88a3aa4e0a8432e41
 
 Package: curl-cffi
 Version: 0.16.3-1
@@ -39,7 +39,7 @@ SHA1: a888f40a62523839935a981480aa5485d13bf30e
 SHA256: 923654e12a7daa92f49bee209fe7d14b1d93ec2453a0b851e6e95a1348898fc2
 
 Package: pipx
-Version: 1.19.2-1
+Version: 1.19.3-1
 Architecture: all
 Maintainer: Twilight <twilight@aliveos.org>
 Installed-Size: 
@@ -51,11 +51,11 @@ Description: Install and run Python applications in isolated environments
  pipx installs Python CLIs (yt-dlp, black, gallery-dl, ...) into
  isolated venvs and exposes their binaries on PATH. Drop-in return
  of the package removed from upstream Termux repos.
-Filename: pool/main/pipx_1.19.2-1_all.deb
-Size: 1184
-MD5sum: 95e74f4abad277f3f46349056c6a6103
-SHA1: 04aab759527806d2cc0768751a3d64993ed7ee10
-SHA256: d94a73a4ad04238005cde9e8e01a1bf2b7afc33d1a9881a5c3c6b83d500f6ffb
+Filename: pool/main/pipx_1.19.3-1_all.deb
+Size: 1188
+MD5sum: eca326ed7c3515ce012e25bea76eb4a2
+SHA1: 371f118add0219f9c17d8b1e929ef2df334ebe68
+SHA256: d4cbc7036e3ff92f37e362855707137f52998a61bfdc6a17e160b0c7759e6d38
 
 Package: termux-mcp
 Version: 0.15.0-1
@@ -78,7 +78,7 @@ SHA1: a7c4e3e5e40b9800d2e48f0024792da3376b4dee
 SHA256: ceb32a82011fa257c9fbd4145c9d3b59cac9c7fb9c1f1063a005cf1b1447718e
 
 Package: wrangler
-Version: 4.171.0-1
+Version: 4.171.1-1
 Architecture: all
 Maintainer: Twilight <twilight@aliveos.org>
 Installed-Size: 0
@@ -90,14 +90,14 @@ Description: Cloudflare Workers CLI
  Cloudflare Workers command-line tooling. Cloud API commands only
  (deploy, tail, pages, r2, kv, etc). Local dev server (wrangler dev)
  is not supported on Termux as workerd does not ship Android binaries.
-Filename: pool/main/wrangler_4.171.0-1_all.deb
-Size: 1544
-MD5sum: bbfd0ba19cc704f49cb65e69f8bc03a4
-SHA1: c90707f254a63a24f421c4cc0898920a8c8dbb20
-SHA256: 60bc918d78108fdfaa92c03d5637bec445de18b465e113db63ab68d36de9aa53
+Filename: pool/main/wrangler_4.171.1-1_all.deb
+Size: 1548
+MD5sum: d38dd92832f0ff836991c9b4ebd80582
+SHA1: 92cc7c7a22b187d4156600178099572f14ebbb7c
+SHA256: 701883520607c66fc9eeef0a72762ad7804c49823e134569fa7b019bcc1b2e2a
 
 Package: yt-dlp-git
-Version: 2026.12.04-1
+Version: 2026.12.08-1
 Architecture: all
 Maintainer: Twilight <twilight@aliveos.org>
 Installed-Size: 0
@@ -109,11 +109,11 @@ Description: Video/audio downloader, git master snapshot
  yt-dlp installed straight from upstream master, so site extractors
  are days (not months) old. Reinstall/upgrade the package to pull the
  latest fixes. Pair with curl-cffi for --impersonate support.
-Filename: pool/main/yt-dlp-git_2026.12.04-1_all.deb
-Size: 1072
-MD5sum: 4dbfc90cc24df9249a2bffe46f5618cd
-SHA1: d4415af3d3307143b2b507865b795ce288378054
-SHA256: 864aca1fe00571ab4623e70e035938fc796bbf8f6c8da56ed523d1456b77075d
+Filename: pool/main/yt-dlp-git_2026.12.08-1_all.deb
+Size: 1076
+MD5sum: a3ab7f41e9d4633233dbe27331f261ae
+SHA1: d570c7fcc54004e5ea2847ad9fc35435c4ed700e
+SHA256: b64a35a1ade5fc661da988e9dbaa880bd567650623cdf4218cc0406e41f76095
 
 Package: yt-tui
 Version: 1.3.0-1
@@ -129,7 +129,7 @@ Description: Curses TUI for yt-dlp with search and queueing
  with yt-dlp: YouTube search (videos + playlists), format picker,
  queue progress, history and mpv-style playback via termux-open.
 Filename: pool/main/yt-tui_1.3.0-1_all.deb
-Size: 1112
-MD5sum: d844c2f3f8151f0b9a9fd630ca4a0298
-SHA1: 717a3ad27b01b5152d775f95a85e1c0bc4f9ad1a
-SHA256: 1343e464433a80df8ae0ed16437a780db1df064902f41e5516267036346f132f
+Size: 1116
+MD5sum: 5268b57feed203bdd34354ee68fee17d
+SHA1: 63cb53ceedce572e7f7433481868c8b3b49496f2
+SHA256: 8f5b2cdc5aef1372bc8cffc2356501e3ea0a93eefe70215382c6651f787424c3

@@ -1,8 +1,28 @@
-Package: antigravity-cli
-Version: 1.5.25-1
+Package: 9router-go
+Version: 1.9.18-exp.15-1
 Architecture: x86_64
 Maintainer: Twilight <twilight@aliveos.org>
-Installed-Size: 311300
+Installed-Size: 55867
+Depends: termux-tools
+Section: devel
+Priority: optional
+Homepage: https://github.com/luqman-v1/9router-go
+Description: High-performance Go proxy gateway for 9Router LLM routing
+ Drop-in replacement for the Node.js 9Router: an OpenAI-compatible
+ routing gateway for Claude, GPT, Gemini, DeepSeek and other providers,
+ with smart fallback, provider health checks and a web dashboard.
+ Single static Go binary, no Node.js and no proot required.
+Filename: pool/main/9router-go_1.9.18-exp.15-1_termux_x86_64.deb
+Size: 15595352
+MD5sum: 3d79a668b5446ad1a749fe7948de6258
+SHA1: b30b10defe281a48f7f9b2110bc3663401db6e01
+SHA256: be084cb6bf422f0989dae2a83644016714da93d18a9ba3df905303b0decc6e4a
+
+Package: antigravity-cli
+Version: 1.5.26-1
+Architecture: x86_64
+Maintainer: Twilight <twilight@aliveos.org>
+Installed-Size: 312696
 Depends: glibc-repo, glibc, resolv-conf, ca-certificates
 Section: devel
 Priority: optional
@@ -10,11 +30,11 @@ Homepage: https://antigravity.google/cli
 Description: Google Antigravity CLI - AI coding agent
  Antigravity CLI brings multi-step reasoning, multi-file editing, tool
  calling, and persistent history to your terminal.
-Filename: pool/main/antigravity-cli_1.5.25-1_termux_x86_64.deb
-Size: 86466744
-MD5sum: eeffa9e5f8525abfbc8f282a47c96c36
-SHA1: dcb883958dc4b08eebd19005a46170de07aa9a83
-SHA256: a06cba73d05bc9ada577a1528714df83e8ad6c7a2c9ac7daf309bc23bfe98fa1
+Filename: pool/main/antigravity-cli_1.5.26-1_termux_x86_64.deb
+Size: 86615800
+MD5sum: c8dcf519318b39fd5d063c3c1e35a9da
+SHA1: 57273290e1a059961118ea6953ddd9edc5fbfcdc
+SHA256: 63d559b30d4be2d744f2d8ee6f502c2f72d0b90ddfe34d26344cbd11afb77ac1
 
 Package: muse-code
 Version: 1.4.25.r9361.1-1
@@ -30,12 +50,12 @@ Description: Terminal-based AI coding agent powered by Meta's Muse Spark
  session picker, multi-agent MCP manager, and token usage dashboard.
 Filename: pool/main/muse-code_1.4.25.r9361.1-1_termux_x86_64.deb
 Size: 92820820
-MD5sum: 57579973760941e0bfee4517d6d240d3
-SHA1: 042b4600702a62060cbc3147d9f5972a9b34c929
-SHA256: d8063459776e3034e34722d1069c3a8f64e3c925829ff059be14b3513308e468
+MD5sum: bbe900c6272350e4e54f582f5e24fe1e
+SHA1: 7de64c63266e38ff85e02f8c1a6345b7689df3f4
+SHA256: 427dfd64bea8f1e5df0342e37fcf5491723c4c0426b1273b71883472ab0f0035
 
 Package: oh-my-pi
-Version: 19.4.3-1
+Version: 19.4.9-1
 Architecture: x86_64
 Maintainer: Twilight <twilight@aliveos.org>
 Installed-Size: 2
@@ -47,11 +67,11 @@ Description: Oh-My-Pi - a coding agent with the IDE wired in
  Plugin manager for Pi - think oh-my-zsh but for Pi. Install themes,
  agents, commands, and tools with a single command. Uses glibc bridge
  for Termux compatibility. Binary downloaded on first run.
-Filename: pool/main/oh-my-pi_19.4.3-1_termux_x86_64.deb
+Filename: pool/main/oh-my-pi_19.4.9-1_termux_x86_64.deb
 Size: 2132
-MD5sum: 2121dcd210c5e3d8167e71e5a5db525e
-SHA1: 890e1bce611b65feaab12c2d122049e7819fb7e3
-SHA256: a7317ecb46f3da4edcb549ac72cf7cbfb4358e8318c52404f4b6956daf9e4114
+MD5sum: 00e8b6728f03a1e564fb5cf2091156a4
+SHA1: 587a7581642fa0ccbd115330303fd69227129273
+SHA256: bbbe57f30ecf98e2cf4fbca94b3dea05b2c43e0ad2ab39983b99869700c6419f
 
 Package: opencode-legacy
 Version: 1.19.6-1
@@ -72,10 +92,10 @@ SHA1: 4ce467c9b7fae543de60133323b5103a38181bc6
 SHA256: a4d5def6138cd9a84fdc91b42f275622aed645b9287d504831e6024521d42842
 
 Package: opencode
-Version: 2.4.4-1
+Version: 2.4.6-1
 Architecture: x86_64
 Maintainer: Twilight <twilight@aliveos.org>
-Installed-Size: 260562
+Installed-Size: 267046
 Depends: glibc-repo, glibc, ripgrep, jq, nodejs-lts
 Section: devel
 Priority: optional
@@ -84,8 +104,8 @@ Description: AI-powered coding assistant for the terminal (v2)
  OpenCode is an interactive AI coding assistant that runs in your terminal.
  Runs on the glibc bridge with an exec-spawn shim; no proot required.
  Conflicts with  (v1): install only one of them.
-Filename: pool/main/opencode_2.4.4-1_termux_x86_64.deb
-Size: 99828564
-MD5sum: 2272cd178cfd1da6b5d517e3484a9ad1
-SHA1: 4db07daf1f3ff786b3472efddc540f8753263ddc
-SHA256: ed181630e2caa15b0f6f5a1b99604b670d18f80087fe3f32816e390bddd6d745
+Filename: pool/main/opencode_2.4.6-1_termux_x86_64.deb
+Size: 101513976
+MD5sum: 3116af5183eca56f5300f9a891a44dfc
+SHA1: 5b9921712972752e1cfd106505093c2b335d4525
+SHA256: 0909f628c6788487fccb8dc1d09278b9b27e13db72763b276128a795253d1984

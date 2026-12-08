@@ -1,8 +1,28 @@
-Package: agentty
-Version: 0.9.72-1
+Package: 9router-go
+Version: 1.9.18-exp.15-1
 Architecture: aarch64
 Maintainer: Twilight <twilight@aliveos.org>
-Installed-Size: 19148
+Installed-Size: 52098
+Depends: termux-tools
+Section: devel
+Priority: optional
+Homepage: https://github.com/luqman-v1/9router-go
+Description: High-performance Go proxy gateway for 9Router LLM routing
+ Drop-in replacement for the Node.js 9Router: an OpenAI-compatible
+ routing gateway for Claude, GPT, Gemini, DeepSeek and other providers,
+ with smart fallback, provider health checks and a web dashboard.
+ Single static Go binary, no Node.js and no proot required.
+Filename: pool/main/9router-go_1.9.18-exp.15-1_termux_aarch64.deb
+Size: 13795832
+MD5sum: 88196b30b795b0a2a851d2e4596c5bec
+SHA1: 0c14547d64139d0177e6abfb024751870452173c
+SHA256: 26f59d4fff60f8ffcedeee1824481dbdb9918ebb11b4467df6f947b9ac4b9ab5
+
+Package: agentty
+Version: 0.9.73-1
+Architecture: aarch64
+Maintainer: Twilight <twilight@aliveos.org>
+Installed-Size: 19213
 Depends: openssl, libnghttp2, libc++
 Section: devel
 Priority: optional
@@ -11,17 +31,17 @@ Description: Blazing-fast AI pair programming in your terminal
  Native Bionic C++ agent (no proot): one static-ish binary with local
  RAG, any-model providers (including OpenAI-compatible endpoints),
  MCP support and agent skills. Run 'agentty' then /connect.
-Filename: pool/main/agentty_0.9.72-1_termux_aarch64.deb
-Size: 4831544
-MD5sum: f64b7c5ddd3d52b045144e7ad0cb5004
-SHA1: 32242b1faf2fc7e21154ab7c2eaec6a675e7758c
-SHA256: fbc8cf58d945f8220b428adb18fd60cddf831d865a7c8306879f0fb5b8ff492d
+Filename: pool/main/agentty_0.9.73-1_termux_aarch64.deb
+Size: 4853148
+MD5sum: 1d8bf2c45b36a378096f2206088264c2
+SHA1: fffbfacebd52bc7e173b417a0f15dc45d689bc6e
+SHA256: 94096e49808832d296d895eefb8b459824e295f73a9776e73b56415e382be085
 
 Package: antigravity-cli
-Version: 1.5.25-1
+Version: 1.5.26-1
 Architecture: aarch64
 Maintainer: Twilight <twilight@aliveos.org>
-Installed-Size: 292312
+Installed-Size: 293656
 Depends: glibc-repo, glibc, resolv-conf, ca-certificates
 Section: devel
 Priority: optional
@@ -29,11 +49,11 @@ Homepage: https://antigravity.google/cli
 Description: Google Antigravity CLI - AI coding agent
  Antigravity CLI brings multi-step reasoning, multi-file editing, tool
  calling, and persistent history to your terminal.
-Filename: pool/main/antigravity-cli_1.5.25-1_termux_aarch64.deb
-Size: 76427680
-MD5sum: cadf83f463a968504dc9854204e237ff
-SHA1: e96107a0c02a46d2282bfe8522cdb4ad099af5f1
-SHA256: 54d396ba2c5aab086360ebce90f2317577e160c86bd0c0fd17968602a5067881
+Filename: pool/main/antigravity-cli_1.5.26-1_termux_aarch64.deb
+Size: 76600144
+MD5sum: 218d6983ee9e177d31425d65712220b1
+SHA1: 5230d13c61fc7d0c8d6ad41d42f7311db113b825
+SHA256: 28e4b7f429297d883c64bcf491cc274926b4d766e9991445a85f29805fe7ff25
 
 Package: muse-code
 Version: 1.4.25.r9361.1-1
@@ -54,7 +74,7 @@ SHA1: 807a5565c49907b6dd500f5eac9d159f8bd066b0
 SHA256: 39312d3952cb4f1e16b81d5c6d04738fd5c076e255ecc1330a125611734879b3
 
 Package: oh-my-pi
-Version: 19.4.3-1
+Version: 19.4.9-1
 Architecture: aarch64
 Maintainer: Twilight <twilight@aliveos.org>
 Installed-Size: 2
@@ -66,11 +86,11 @@ Description: Oh-My-Pi - a coding agent with the IDE wired in
  Plugin manager for Pi - think oh-my-zsh but for Pi. Install themes,
  agents, commands, and tools with a single command. Uses glibc bridge
  for Termux compatibility. Binary downloaded on first run.
-Filename: pool/main/oh-my-pi_19.4.3-1_termux_aarch64.deb
+Filename: pool/main/oh-my-pi_19.4.9-1_termux_aarch64.deb
 Size: 2132
-MD5sum: a1e0708b52d5a4997de33b9b075e70fd
-SHA1: c7dd71c4a408fbf716cc4ddc6556ca1e0fdeb3e3
-SHA256: a1d23a6198c9feeaf25a77adc0c2b4705865ec10eb00724b7c7c916cd14f1f08
+MD5sum: 83a7969cb23a154789f5dcef3bf8b802
+SHA1: e943e05de5579fc6539b96875794d33b1794ca8c
+SHA256: 4a9a4e6cc8f3e3097d2254ffc70500649abd28ff32695657b681ebb78cd0e6e6
 
 Package: opencode-legacy
 Version: 1.19.6-1
@@ -91,10 +111,10 @@ SHA1: 5898a66a535d0a6f8c52fef56a1cd01dc32f63d2
 SHA256: bcf397d89ddb1cddb5a9ad6a044016af87137d0c6d1faf3e9c37316a9478f388
 
 Package: opencode
-Version: 2.4.4-1
+Version: 2.4.6-1
 Architecture: aarch64
 Maintainer: Twilight <twilight@aliveos.org>
-Installed-Size: 255036
+Installed-Size: 260732
 Depends: glibc-repo, glibc, ripgrep, jq, nodejs-lts
 Section: devel
 Priority: optional
@@ -103,8 +123,8 @@ Description: AI-powered coding assistant for the terminal (v2)
  OpenCode is an interactive AI coding assistant that runs in your terminal.
  Runs on the glibc bridge with an exec-spawn shim; no proot required.
  Conflicts with  (v1): install only one of them.
-Filename: pool/main/opencode_2.4.4-1_termux_aarch64.deb
-Size: 94887884
-MD5sum: d851f73cc6f3afa04bc1462e7c33edd4
-SHA1: 6b7bb06e08c5164875f58775e647d5ed7ae5686f
-SHA256: 932ae67bcaee71028b97a1b29b1ef5d25eb63da5b26962e5555d87a69e652ff0
+Filename: pool/main/opencode_2.4.6-1_termux_aarch64.deb
+Size: 96337400
+MD5sum: a4231cf4a245bb642e2469171ae1ade2
+SHA1: 7c3f09f3defa6e494927d5d07b0bbc15d1154cb7
+SHA256: 424da0fbd184431fe32153367be83fbf71fe038278266c7601f82a3730a6e1d0
