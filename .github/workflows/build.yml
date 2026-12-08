@@ -163,6 +163,47 @@ jobs:
       - name: Build agentty (aarch64)
         run: AGENTTY_BIN="$GITHUB_WORKSPACE/agentty-build-arm64-v8a/agentty" bash packages/agentty/build.sh aarch64
 
+      # --- 9router-go: pure-Go gateway, cross-compiled for Android ---
+      # aarch64 needs no cgo (arm64 has Go's internal linker); Go's
+      # android/amd64 port requires external linking, so x86_64 builds with
+      # cgo against the NDK's clang.
+      - name: Build 9router-go (aarch64)
+        env:
+          ANDROID_NDK_HOME: ${{ steps.setup-ndk.outputs.ndk-path }}
+        run: |
+          set -euo pipefail
+          SRC="$GITHUB_WORKSPACE/9router-go-src"
+          git clone --depth 1 https://github.com/luqman-v1/9router-go.git "$SRC"
+          cd "$SRC"
+          # The web dashboard is embedded; build it before the Go binary.
+          ( cd web && npm install --no-audit --no-fund --ignore-scripts \
+              && npx tsc -b && npx vite build )
+          export GOOS=android GOARCH=arm64 CGO_ENABLED=0
+          go build -trimpath \
+            -ldflags="-s -w -X 9router/proxy/internal/updater.CurrentVersion=$(cat VERSION)" \
+            -o "$GITHUB_WORKSPACE/9router-go-arm64" ./cmd/9router-go/
+          file "$GITHUB_WORKSPACE/9router-go-arm64"
+
+      - name: Build 9router-go (x86_64)
+        env:
+          ANDROID_NDK_HOME: ${{ steps.setup-ndk.outputs.ndk-path }}
+        run: |
+          set -euo pipefail
+          SRC="$GITHUB_WORKSPACE/9router-go-src"
+          cd "$SRC"
+          export GOOS=android GOARCH=amd64 CGO_ENABLED=1
+          export CC="$ANDROID_NDK_HOME/toolchains/llvm/prebuilt/linux-x86_64/bin/x86_64-linux-android24-clang"
+          go build -trimpath \
+            -ldflags="-s -w -X 9router/proxy/internal/updater.CurrentVersion=$(cat VERSION)" \
+            -o "$GITHUB_WORKSPACE/9router-go-amd64" ./cmd/9router-go/
+          file "$GITHUB_WORKSPACE/9router-go-amd64"
+
+      - name: Build 9router-go (aarch64 deb)
+        run: NINEROUTER_GO_BIN="$GITHUB_WORKSPACE/9router-go-arm64" bash packages/9router-go/build.sh aarch64
+
+      - name: Build 9router-go (x86_64 deb)
+        run: NINEROUTER_GO_BIN="$GITHUB_WORKSPACE/9router-go-amd64" bash packages/9router-go/build.sh x86_64
+
       # --- pipx (pip wrapper, all arch) ---
       - name: Build pipx
         run: dpkg-deb -Zxz --build packages/pipx debs/

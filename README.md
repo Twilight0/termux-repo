@@ -14,6 +14,7 @@ curl -sL https://twilight0.github.io/termux-repo/install.sh | bash
 |---------|-------------|------|
 | `wrangler` | Cloudflare Workers CLI (cloud API only, no local dev) | all |
 | `9router` | Free AI coding router with smart fallback | all |
+| `9router-go` | Same router as a single static Go binary (no Node.js) | aarch64, x86_64 |
 | `curl-cffi` | Browser TLS impersonation for Python (yt-dlp --impersonate) | all |
 | `yt-dlp-git` | Video/audio downloader, git master snapshot | all |
 | `agentty` | Blazing-fast AI pair programmer, native Bionic build | aarch64 |
