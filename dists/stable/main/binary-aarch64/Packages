@@ -2,7 +2,7 @@ Package: 9router-go
 Version: 1.9.18-exp.15-1
 Architecture: aarch64
 Maintainer: Twilight <twilight@aliveos.org>
-Installed-Size: 52098
+Installed-Size: 52738
 Depends: termux-tools
 Section: devel
 Priority: optional
@@ -13,10 +13,10 @@ Description: High-performance Go proxy gateway for 9Router LLM routing
  with smart fallback, provider health checks and a web dashboard.
  Single static Go binary, no Node.js and no proot required.
 Filename: pool/main/9router-go_1.9.18-exp.15-1_termux_aarch64.deb
-Size: 13795832
-MD5sum: 88196b30b795b0a2a851d2e4596c5bec
-SHA1: 0c14547d64139d0177e6abfb024751870452173c
-SHA256: 26f59d4fff60f8ffcedeee1824481dbdb9918ebb11b4467df6f947b9ac4b9ab5
+Size: 13961928
+MD5sum: 890caa44bcf09879f566023b60b17606
+SHA1: 5842995d3e388dc36171b63b2896762bd6708858
+SHA256: 8625637ab316090a54fbdbd8e626c040c62667a9ce72608d4f300a39f23a8168
 
 Package: agentty
 Version: 0.9.73-1
@@ -38,10 +38,10 @@ SHA1: fffbfacebd52bc7e173b417a0f15dc45d689bc6e
 SHA256: 94096e49808832d296d895eefb8b459824e295f73a9776e73b56415e382be085
 
 Package: antigravity-cli
-Version: 1.5.26-1
+Version: 1.5.30-1
 Architecture: aarch64
 Maintainer: Twilight <twilight@aliveos.org>
-Installed-Size: 293656
+Installed-Size: 316568
 Depends: glibc-repo, glibc, resolv-conf, ca-certificates
 Section: devel
 Priority: optional
@@ -49,11 +49,11 @@ Homepage: https://antigravity.google/cli
 Description: Google Antigravity CLI - AI coding agent
  Antigravity CLI brings multi-step reasoning, multi-file editing, tool
  calling, and persistent history to your terminal.
-Filename: pool/main/antigravity-cli_1.5.26-1_termux_aarch64.deb
-Size: 76600144
-MD5sum: 218d6983ee9e177d31425d65712220b1
-SHA1: 5230d13c61fc7d0c8d6ad41d42f7311db113b825
-SHA256: 28e4b7f429297d883c64bcf491cc274926b4d766e9991445a85f29805fe7ff25
+Filename: pool/main/antigravity-cli_1.5.30-1_termux_aarch64.deb
+Size: 86032760
+MD5sum: 3d2a15e1aeb0e4f647d88d7956e20d7f
+SHA1: 5422d7490922230ebf522bc309ca60f53dd15d03
+SHA256: 27b980bca50679a905aa8bd29e2307d876e7460a44b5b906a9d99d64a722e341
 
 Package: muse-code
 Version: 1.4.25.r9361.1-1
@@ -125,6 +125,6 @@ Description: AI-powered coding assistant for the terminal (v2)
  Conflicts with  (v1): install only one of them.
 Filename: pool/main/opencode_2.4.6-1_termux_aarch64.deb
 Size: 96337400
-MD5sum: a4231cf4a245bb642e2469171ae1ade2
-SHA1: 7c3f09f3defa6e494927d5d07b0bbc15d1154cb7
-SHA256: 424da0fbd184431fe32153367be83fbf71fe038278266c7601f82a3730a6e1d0
+MD5sum: 24245273617ff0c1f3f105f0603062f3
+SHA1: 49d3e87bb3f35406bb29cdb27132008b4f222d4d
+SHA256: 75c57c2ca4442ad7e8ba5f2bd931e83f82e1204ab834f8ce6f2825ff90600672

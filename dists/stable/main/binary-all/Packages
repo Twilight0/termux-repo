@@ -52,10 +52,10 @@ Description: Install and run Python applications in isolated environments
  isolated venvs and exposes their binaries on PATH. Drop-in return
  of the package removed from upstream Termux repos.
 Filename: pool/main/pipx_1.19.3-1_all.deb
-Size: 1188
-MD5sum: eca326ed7c3515ce012e25bea76eb4a2
-SHA1: 371f118add0219f9c17d8b1e929ef2df334ebe68
-SHA256: d4cbc7036e3ff92f37e362855707137f52998a61bfdc6a17e160b0c7759e6d38
+Size: 1184
+MD5sum: 82db25f57cfff35195422b2f3ec6313f
+SHA1: 6ea84e2deae7e4e778c39731ba7f47604cba9f40
+SHA256: fca475fc8163600a1f21a4f995ead8ccc1b731d5f040a2fcaf0d845c66e99e61
 
 Package: termux-mcp
 Version: 0.15.0-1
@@ -129,7 +129,7 @@ Description: Curses TUI for yt-dlp with search and queueing
  with yt-dlp: YouTube search (videos + playlists), format picker,
  queue progress, history and mpv-style playback via termux-open.
 Filename: pool/main/yt-tui_1.3.0-1_all.deb
-Size: 1116
-MD5sum: 5268b57feed203bdd34354ee68fee17d
-SHA1: 63cb53ceedce572e7f7433481868c8b3b49496f2
-SHA256: 8f5b2cdc5aef1372bc8cffc2356501e3ea0a93eefe70215382c6651f787424c3
+Size: 1112
+MD5sum: 4991b95ca4bf2040297b10eb4fa44345
+SHA1: 1e69566f99b02540b38d24fa805a447f163d13bf
+SHA256: acb9dcad056a08ddaf07c84f9b03b654250d826028a4d652a434e2dde93e3de5

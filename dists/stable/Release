@@ -5,11 +5,11 @@ Architectures: aarch64 all x86_64
 Components: main
 Description: Twilight custom termux repository
 Suite: stable
-Date: Tue, 08 Dec 2026 11:08:47 +0000
+Date: Sun, 13 Dec 2026 12:23:20 +0000
 SHA256:
- 5ebef2cd83d6553987a6a3edbbab01b816135ffe5a54fe4b17c65ba6a85059f9 5072 main/binary-aarch64/Packages
- 6f9fe41ddcc5a32e4a72a7918d674ca0a23da8178365cf89cca9f7739e1a88df 2188 main/binary-aarch64/Packages.xz
- 6bb4799071ffcd549832d04c329102cf6046c979763c7362b744a0bd60f42fdc 5111 main/binary-all/Packages
- f29001c8e7772d4f5ed89685ae2b52437e43e921334df3a767e7b94cd8e9fd80 2296 main/binary-all/Packages.xz
- a17e354d9c129e7e5113e7b60659a8b6db874cd79cb7e228efc944c6fd68def3 4333 main/binary-x86_64/Packages
- d9d2e82e75cb55a7930d53b378743db9cb41dc0b24f9f4aa5171172c6506b139 1912 main/binary-x86_64/Packages.xz
+ 62bb4d98179a5397bf2256f39a0b212f245b734816741e47b6e68e399f52ca6c 5072 main/binary-aarch64/Packages
+ d9cd8985fb411a92499add4a577a1ebcd0e06ac27edb4bb15dfdcf78623688dc 2188 main/binary-aarch64/Packages.xz
+ 0d3c34930f24adcd7cd49172bd6b0790ad70eff0b8f0379da51bad59e8ca41f5 5111 main/binary-all/Packages
+ e7a391b70fa14e337aba900b3f14418e71fd2fe53136ebeb1ea70701e0d96767 2300 main/binary-all/Packages.xz
+ f9665c581fea84e13ac4f379c89b0db1f0734e3db2637585e498d831a023dae5 4333 main/binary-x86_64/Packages
+ 71be065e3e8f2404e38c3e5191b7b7d48b9af0ccb3bb22e3fd26beadc6355d4d 1912 main/binary-x86_64/Packages.xz

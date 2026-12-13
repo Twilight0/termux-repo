@@ -2,7 +2,7 @@ Package: 9router-go
 Version: 1.9.18-exp.15-1
 Architecture: x86_64
 Maintainer: Twilight <twilight@aliveos.org>
-Installed-Size: 55867
+Installed-Size: 56595
 Depends: termux-tools
 Section: devel
 Priority: optional
@@ -13,16 +13,16 @@ Description: High-performance Go proxy gateway for 9Router LLM routing
  with smart fallback, provider health checks and a web dashboard.
  Single static Go binary, no Node.js and no proot required.
 Filename: pool/main/9router-go_1.9.18-exp.15-1_termux_x86_64.deb
-Size: 15595352
-MD5sum: 3d79a668b5446ad1a749fe7948de6258
-SHA1: b30b10defe281a48f7f9b2110bc3663401db6e01
-SHA256: be084cb6bf422f0989dae2a83644016714da93d18a9ba3df905303b0decc6e4a
+Size: 15799172
+MD5sum: 31f0db6573de2efc32ed416394d8f7ee
+SHA1: 3d93c24062d348924a0045249d6bcfdc8ec28d9f
+SHA256: 0cd054517fe6c7ff6f4e29e06e228fe4e8a1b7f5d941804609603ce51079c67b
 
 Package: antigravity-cli
-Version: 1.5.26-1
+Version: 1.5.30-1
 Architecture: x86_64
 Maintainer: Twilight <twilight@aliveos.org>
-Installed-Size: 312696
+Installed-Size: 336780
 Depends: glibc-repo, glibc, resolv-conf, ca-certificates
 Section: devel
 Priority: optional
@@ -30,11 +30,11 @@ Homepage: https://antigravity.google/cli
 Description: Google Antigravity CLI - AI coding agent
  Antigravity CLI brings multi-step reasoning, multi-file editing, tool
  calling, and persistent history to your terminal.
-Filename: pool/main/antigravity-cli_1.5.26-1_termux_x86_64.deb
-Size: 86615800
-MD5sum: c8dcf519318b39fd5d063c3c1e35a9da
-SHA1: 57273290e1a059961118ea6953ddd9edc5fbfcdc
-SHA256: 63d559b30d4be2d744f2d8ee6f502c2f72d0b90ddfe34d26344cbd11afb77ac1
+Filename: pool/main/antigravity-cli_1.5.30-1_termux_x86_64.deb
+Size: 97383508
+MD5sum: 04a05d3ca3002d68beebafb2e9e789cb
+SHA1: 4f24eedc2756d87bb65280e908827e5974ad5eea
+SHA256: fc3957d1ff9763b6d15cdb1c626af52c78d27733d69571b38b095ed7195d8151
 
 Package: muse-code
 Version: 1.4.25.r9361.1-1
@@ -50,9 +50,9 @@ Description: Terminal-based AI coding agent powered by Meta's Muse Spark
  session picker, multi-agent MCP manager, and token usage dashboard.
 Filename: pool/main/muse-code_1.4.25.r9361.1-1_termux_x86_64.deb
 Size: 92820820
-MD5sum: bbe900c6272350e4e54f582f5e24fe1e
-SHA1: 7de64c63266e38ff85e02f8c1a6345b7689df3f4
-SHA256: 427dfd64bea8f1e5df0342e37fcf5491723c4c0426b1273b71883472ab0f0035
+MD5sum: 5ce32695161cec3f2ed352cadce994d2
+SHA1: e9534c5a0503a62b584abf61e7c12d54d24022b0
+SHA256: c7aab878379cb929e5be6ad1e05f8d0605a020e822498ee9cc77e1ed667fec63
 
 Package: oh-my-pi
 Version: 19.4.9-1
@@ -105,7 +105,7 @@ Description: AI-powered coding assistant for the terminal (v2)
  Runs on the glibc bridge with an exec-spawn shim; no proot required.
  Conflicts with  (v1): install only one of them.
 Filename: pool/main/opencode_2.4.6-1_termux_x86_64.deb
-Size: 101513976
-MD5sum: 3116af5183eca56f5300f9a891a44dfc
-SHA1: 5b9921712972752e1cfd106505093c2b335d4525
-SHA256: 0909f628c6788487fccb8dc1d09278b9b27e13db72763b276128a795253d1984
+Size: 101513984
+MD5sum: 6569d982f85ebd7a273cec219d183e19
+SHA1: 492ff367e0be03401be665d4193099e7500f43e5
+SHA256: b0267d9fd5a79450c5735679fdc550fbae7864c1d9060a7bde8090b48a62f710
