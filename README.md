@@ -17,7 +17,7 @@ curl -sL https://twilight0.github.io/termux-repo/install.sh | bash
 | `9router-go` | Same router as a single static Go binary (no Node.js) | aarch64, x86_64 |
 | `curl-cffi` | Browser TLS impersonation for Python (yt-dlp --impersonate) | all |
 | `yt-dlp-git` | Video/audio downloader, git master snapshot | all |
-| `agentty` | Blazing-fast AI pair programmer, native Bionic build | aarch64 |
+| `xibe` | Blazing-fast AI pair programmer, native Bionic build (formerly `agentty`) | aarch64 |
 | `pipx` | Install/run Python apps in isolated venvs | all |
 | `yt-tui` | Curses TUI for yt-dlp (search, queue, history) | all |
 | `termux-mcp` | Termux REST API daemon + native MCP server for AI agents | all |

@@ -64,9 +64,9 @@ jobs:
       - name: Build yt-dlp-git
         run: bash scripts/build-deb.sh packages/yt-dlp-git debs/
 
-      # --- agentty: NDK cross-compile for Android (aarch64 + x86_64) ---
-      - name: Read agentty version
-        run: echo "AGENTTY_VERSION=$(cat packages/agentty/VERSION)" >> "$GITHUB_ENV"
+      # --- xibe (formerly agentty): NDK cross-compile for Android (aarch64) ---
+      - name: Read xibe version
+        run: echo "XIBE_VERSION=$(cat packages/xibe/VERSION)" >> "$GITHUB_ENV"
 
       - name: Set up NDK r30
         id: setup-ndk
@@ -78,48 +78,52 @@ jobs:
         uses: actions/cache@v4
         with:
           path: ~/.ccache
-          key: agentty-ccache-r30-${{ hashFiles('packages/agentty/VERSION', 'packages/agentty/android-epoll.patch') }}
-          restore-keys: agentty-ccache-r30-
+          key: xibe-ccache-r30-${{ hashFiles('packages/xibe/VERSION', 'packages/xibe/android-epoll.patch') }}
+          restore-keys: |
+            xibe-ccache-r30-
+            agentty-ccache-r30-
 
-      - name: Checkout agentty sources
+      - name: Checkout xibe sources
         uses: actions/checkout@v4
         with:
-          repository: 1ay1/agentty
-          ref: v${{ env.AGENTTY_VERSION }}
+          repository: xibe-ai/xibe
+          ref: v${{ env.XIBE_VERSION }}
           submodules: recursive
-          path: agentty-src
+          path: xibe-src
 
       - name: Apply Android patches
         run: |
-          # Upstream (1ay1/agentty) has merged both Android fixes under
-          # different comments, so the patches no longer apply on new tags.
-          # Apply only when the Android guard is missing, to stay green on
-          # both old and new upstreams.
-          #
-          # jaal: the old build gated the epoll backend on
-          # CMAKE_SYSTEM_NAME STREQUAL "Linux". Newer tags replaced that
-          # with compile-time detection (jaal_target_is), where __linux__
-          # is defined on Android too, so epoll is picked there as well.
-          JAAL_CMAKE=agentty-src/third_party/maya/third_party/jaal/CMakeLists.txt
-          if grep -q 'STREQUAL "Android"' "$JAAL_CMAKE"; then
+          # Upstream (xibe-ai/xibe, formerly 1ay1/agentty) has merged both Android
+          # fixes under different comments, so the patches no longer apply on new
+          # tags. Apply only when the file exists and the Android guard is missing,
+          # to stay green on both old and new upstreams.
+          JAAL_CMAKE=xibe-src/third_party/maya/third_party/jaal/CMakeLists.txt
+          if [ ! -f "$JAAL_CMAKE" ]; then
+            echo "jaal CMakeLists.txt not present, skipping android-epoll.patch"
+          elif grep -q 'STREQUAL "Android"' "$JAAL_CMAKE"; then
             echo "jaal already handles Android, skipping android-epoll.patch"
           elif ! grep -q 'STREQUAL "Linux"' "$JAAL_CMAKE"; then
             echo "jaal no longer gates on CMAKE_SYSTEM_NAME (compile-time detection), skipping android-epoll.patch"
           else
-            git -C agentty-src/third_party/maya/third_party/jaal apply "$GITHUB_WORKSPACE/packages/agentty/android-epoll.patch"
+            git -C xibe-src/third_party/maya/third_party/jaal apply "$GITHUB_WORKSPACE/packages/xibe/android-epoll.patch"
           fi
-          if grep -q 'STREQUAL "Android"' agentty-src/third_party/claybin/CMakeLists.txt; then
+          CLAYBIN_CMAKE=xibe-src/third_party/claybin/CMakeLists.txt
+          if [ ! -f "$CLAYBIN_CMAKE" ]; then
+            echo "claybin CMakeLists.txt not present, skipping android-claybin.patch"
+          elif grep -q 'STREQUAL "Android"' "$CLAYBIN_CMAKE"; then
             echo "claybin already handles Android, skipping android-claybin.patch"
           else
-            git -C agentty-src/third_party/claybin apply "$GITHUB_WORKSPACE/packages/agentty/android-claybin.patch"
+            git -C xibe-src/third_party/claybin apply "$GITHUB_WORKSPACE/packages/xibe/android-claybin.patch"
           fi
 
       - name: Restore Android dep builds
         id: dep-cache
         uses: actions/cache/restore@v4
         with:
-          path: agentty-deps
-          key: agentty-termux-deps-${{ hashFiles('packages/agentty/build-deps-android.sh') }}
+          path: xibe-deps
+          key: xibe-termux-deps-${{ hashFiles('packages/xibe/build-deps-android.sh') }}
+          restore-keys: |
+            agentty-termux-deps-${{ hashFiles('packages/xibe/build-deps-android.sh') }}
 
       - name: Build OpenSSL + nghttp2 for Android
         if: steps.dep-cache.outputs.cache-hit != 'true'
@@ -127,23 +131,23 @@ jobs:
           ANDROID_NDK_HOME: ${{ steps.setup-ndk.outputs.ndk-path }}
         run: |
           ANDROID_NDK_HOME="$ANDROID_NDK_HOME" \
-            bash packages/agentty/build-deps-android.sh arm64-v8a "$GITHUB_WORKSPACE/agentty-deps/arm64-v8a"
+            bash packages/xibe/build-deps-android.sh arm64-v8a "$GITHUB_WORKSPACE/xibe-deps/arm64-v8a"
 
       - name: Save Android dep builds
         if: steps.dep-cache.outputs.cache-hit != 'true'
         uses: actions/cache/save@v4
         with:
-          path: agentty-deps
-          key: agentty-termux-deps-${{ hashFiles('packages/agentty/build-deps-android.sh') }}
+          path: xibe-deps
+          key: xibe-termux-deps-${{ hashFiles('packages/xibe/build-deps-android.sh') }}
 
-      - name: Configure and build agentty (arm64-v8a only; upstream targets aarch64-linux-android)
+      - name: Configure and build xibe (arm64-v8a only; upstream targets aarch64-linux-android)
         env:
           ANDROID_NDK_HOME: ${{ steps.setup-ndk.outputs.ndk-path }}
         run: |
           export CCACHE_DIR=~/.ccache
-          DEP="$GITHUB_WORKSPACE/agentty-deps/arm64-v8a"
+          DEP="$GITHUB_WORKSPACE/xibe-deps/arm64-v8a"
           export PKG_CONFIG_PATH="$DEP/lib/pkgconfig"
-          cmake -S agentty-src -B agentty-build-arm64-v8a -G Ninja \
+          cmake -S xibe-src -B xibe-build-arm64-v8a -G Ninja \
             -DCMAKE_TOOLCHAIN_FILE="$ANDROID_NDK_HOME/build/cmake/android.toolchain.cmake" \
             -DANDROID_ABI=arm64-v8a -DANDROID_PLATFORM=android-24 \
             -DCMAKE_BUILD_TYPE=Release \
@@ -154,14 +158,14 @@ jobs:
             -DOPENSSL_CRYPTO_LIBRARY="$DEP/lib/libcrypto.so" \
             -DOPENSSL_INCLUDE_DIR="$DEP/include" \
             -DCMAKE_C_COMPILER_LAUNCHER=ccache -DCMAKE_CXX_COMPILER_LAUNCHER=ccache \
-            -DAGENTTY_AUTO_PULL_MAYA=OFF -DAGENTTY_STANDALONE=OFF -DAGENTTY_BUILD_TESTS=OFF \
+            -DXIBE_STANDALONE=OFF -DXIBE_BUILD_TESTS=OFF \
             -DMAYA_NATIVE_TUNING=OFF
-          cmake --build agentty-build-arm64-v8a --target agentty -j"$(nproc)"
+          cmake --build xibe-build-arm64-v8a --target xibe -j"$(nproc)"
           ccache -s || true
 
-      # --- agentty deb from the NDK cross-compile above ---
-      - name: Build agentty (aarch64)
-        run: AGENTTY_BIN="$GITHUB_WORKSPACE/agentty-build-arm64-v8a/agentty" bash packages/agentty/build.sh aarch64
+      # --- xibe deb from the NDK cross-compile above ---
+      - name: Build xibe (aarch64)
+        run: XIBE_BIN="$GITHUB_WORKSPACE/xibe-build-arm64-v8a/xibe" bash packages/xibe/build.sh aarch64
 
       # --- 9router-go: pure-Go gateway, cross-compiled for Android ---
       # aarch64 needs no cgo (arm64 has Go's internal linker); Go's
