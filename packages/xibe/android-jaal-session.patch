@@ -1,0 +1,38 @@
+diff --git a/src/platform/posix/session.cpp b/src/platform/posix/session.cpp
+--- a/src/platform/posix/session.cpp
++++ b/src/platform/posix/session.cpp
+@@ -11,6 +11,7 @@
+ #include <cstdlib>
+ #include <cstring>
+ #include <fstream>
++#include <utility>
+ 
+ #include <fcntl.h>
+ #include <pwd.h>
+@@ -20,7 +21,7 @@
+ #include <sys/wait.h>
+ #include <unistd.h>
+ 
+-#if __has_include(<execinfo.h>)
++#if __has_include(<execinfo.h>) && (!defined(__ANDROID__) || __ANDROID_API__ >= 33)
+ #  include <execinfo.h>
+ #  define JAAL_HAVE_BACKTRACE 1
+ #else
+@@ -206,7 +207,7 @@ void std_write(int which, std::string_view bytes) noexcept {
+ }
+ 
+ result<owned_handle> anonymous_file(std::string_view bytes) {
+-#if JAAL_OS_LINUX
++#if JAAL_OS_LINUX && (!defined(__ANDROID__) || __ANDROID_API__ >= 30)
+     int fd = ::memfd_create("jaal-anon", 0);
+ #else
+     int fd = -1;
+@@ -228,6 +229,6 @@ result<owned_handle> anonymous_file(std::string_view bytes) {
+         return std::unexpected(error::from_errno(errno, "anonymous_file: write"));
+     }
+     if (::lseek(fd, 0, SEEK_SET) != 0) return std::unexpected(error::from_errno(errno, "anonymous_file: lseek"));
+-    return h;
++    return std::move(h);
+ }
+ 
+ result<std::string> read_all(owned_handle h) {

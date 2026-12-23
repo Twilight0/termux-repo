@@ -78,7 +78,7 @@ jobs:
         uses: actions/cache@v4
         with:
           path: ~/.ccache
-          key: xibe-ccache-r30-${{ hashFiles('packages/xibe/VERSION', 'packages/xibe/android-epoll.patch') }}
+          key: xibe-ccache-r30-${{ hashFiles('packages/xibe/VERSION', 'packages/xibe/android-epoll.patch', 'packages/xibe/android-jaal-session.patch') }}
           restore-keys: |
             xibe-ccache-r30-
             agentty-ccache-r30-
@@ -114,6 +114,14 @@ jobs:
             echo "claybin already handles Android, skipping android-claybin.patch"
           else
             git -C xibe-src/third_party/claybin apply "$GITHUB_WORKSPACE/packages/xibe/android-claybin.patch"
+          fi
+          JAAL_SESSION=xibe-src/third_party/maya/third_party/jaal/src/platform/posix/session.cpp
+          if [ ! -f "$JAAL_SESSION" ]; then
+            echo "jaal session.cpp not present, skipping android-jaal-session.patch"
+          elif grep -q '__ANDROID_API__' "$JAAL_SESSION"; then
+            echo "jaal session.cpp already guards Android API levels, skipping android-jaal-session.patch"
+          else
+            git -C xibe-src/third_party/maya/third_party/jaal apply "$GITHUB_WORKSPACE/packages/xibe/android-jaal-session.patch"
           fi
 
       - name: Restore Android dep builds
